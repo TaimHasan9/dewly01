@@ -1,0 +1,6 @@
+{
+  "name": "dewly",
+  "description": "Single-active skincare formulated in small batches in Lisbon. Interactive 3D packaging, full label transparency, and six-week unretouched results.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
